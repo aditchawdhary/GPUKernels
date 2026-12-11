@@ -38,3 +38,6 @@ int idx = blockDim.x * blockIdx.x + threadIdx.x;
 <img width="752" height="400" alt="image" src="https://github.com/user-attachments/assets/39854243-610c-471e-ab5b-6015629e16c6" />
 
 ## Matrix Multiplication
+
+## Industry blogs and Research blogs
+1. Anthropic engineer Matrix multiplication blog https://siboehm.com/articles/22/CUDA-MMM
