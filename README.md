@@ -41,3 +41,4 @@ int idx = blockDim.x * blockIdx.x + threadIdx.x;
 
 ## Industry blogs and Research blogs
 1. Anthropic engineer Matrix multiplication blog https://siboehm.com/articles/22/CUDA-MMM
+2. Modal blog, Reverse Engineer Flash Attention 4, https://modal.com/blog/reverse-engineer-flash-attention-4
